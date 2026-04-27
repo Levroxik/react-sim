@@ -1,0 +1,14 @@
+{
+  "name": "ac-telemetry-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n FE,BE -c cyan,magenta \"npm --prefix frontend start\" \"npm --prefix backend start\"",
+    "frontend": "npm --prefix frontend start",
+    "backend": "npm --prefix backend start",
+    "install:all": "npm install && npm --prefix frontend install && npm --prefix backend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
